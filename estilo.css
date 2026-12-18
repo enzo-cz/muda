@@ -271,6 +271,7 @@ mark{background:#DCE6F0;color:inherit;border-radius:.15em;padding:0 .05em}
 
 /* ---------- temas ---------- */
 .temas .lado-visual{flex-direction:column;gap:22px}
+.temas .tel{--alto:min(540px,62svh)}
 .muestras{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;max-width:420px}
 .muestras button{width:34px;height:34px;border-radius:50%;border:2px solid transparent;background:var(--c);cursor:pointer;transition:transform .25s var(--suave),border-color .25s;outline-offset:3px;box-shadow:0 0 0 3px var(--papel) inset}
 .muestras button.ya{border-color:var(--c);transform:scale(1.15)}
