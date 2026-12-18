@@ -350,3 +350,13 @@ mark{background:#DCE6F0;color:inherit;border-radius:.15em;padding:0 .05em}
   .larga .tel{--alto:56svh}
   .temas .tel{--alto:44svh}
 }
+/* portadillas de cada eje */
+.capitulo{padding:clamp(110px,22vh,220px) clamp(20px,6vw,80px);background:var(--papel);border-top:1px solid var(--linea)}
+.capitulo.noche{background:var(--noche);color:var(--noche-tinta);border-top:0}
+.capitulo .titulo{font-size:clamp(2.6rem,7vw,5.4rem)}
+.capitulo .texto{font-size:clamp(1.05rem,1.6vw,1.3rem)}
+.portada .mini-nota{opacity:0;transform:translateY(1.2em);transition:transform .5s var(--suave),opacity .5s}
+.listo .portada .mini-nota{opacity:1;transform:none}
+.listo .portada .lista>:nth-child(2){transition-delay:.12s}.listo .portada .lista>:nth-child(3){transition-delay:.24s}.listo .portada .lista>:nth-child(4){transition-delay:.36s}
+.hechos b{text-wrap:balance}
+.detalle .pro{padding:2px 6px;font-size:10px;margin-left:2px}
